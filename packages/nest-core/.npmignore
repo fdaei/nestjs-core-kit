@@ -1,0 +1,9 @@
+# Sources and tooling never ship; `files` in package.json whitelists dist/ and docs.
+src/
+test/
+coverage/
+*.spec.*
+*.tsbuildinfo
+tsconfig*.json
+jest.config.js
+dist/**/*.spec.*

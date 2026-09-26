@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+.env
+.DS_Store
+# copied from the repo root by `prepack`
+packages/nest-core/README.md
