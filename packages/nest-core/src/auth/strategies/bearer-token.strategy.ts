@@ -28,7 +28,7 @@ export function extractBearerToken(request: HttpRequestLike): string | undefined
 export abstract class BearerTokenStrategy<P extends Principal = Principal> implements AuthStrategy<P> {
   abstract readonly name: string;
 
-  authenticate(request: HttpRequestLike, context: ExecutionContext): Awaitable<P | null | undefined> {
+  async authenticate(request: HttpRequestLike, context: ExecutionContext): Promise<P | null> {
     const token = extractBearerToken(request);
     return token ? this.validate(token, request, context) : null;
   }

@@ -18,3 +18,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
   `RoleBasedAbilityFactory`, and the `@Roles`, `@RequirePermissions`, `@RequireAnyPermission`, `@CheckPolicies`,
   `@CurrentAbility` decorators plus `createPermissionDecorator()`.
 - `exceptions`: `ApplicationException` and typed HTTP errors with stable error codes.
+- `exceptions`: `GlobalExceptionFilter` (Express/Fastify via `HttpAdapterHost`, RPC and GraphQL aware),
+  overridable `ErrorResponseFormatter`, pluggable `ExceptionMapper`s and `mongoDuplicateKeyMapper`.
+- `interceptors`: `SerializationInterceptor` + `@Serialize`, `ResponseInterceptor` + `@RawResponse`, `LoggingInterceptor`.
+- `config`: `TypedConfigModule`, `validateConfig`, `createEnv`/`env` readers, `nodeEnv`, `@EnvBoolean`, `@EnvList`.
+- `validation`: `createValidationPipe()` reporting per-field `ValidationFailedError` details.
+- `NestCoreModule.forRoot()` / `forRootAsync()` wiring guards, filter, interceptors and request ids.
