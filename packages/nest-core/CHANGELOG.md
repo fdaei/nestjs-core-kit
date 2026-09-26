@@ -12,3 +12,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 - Initial package scaffolding: build, lint, format and test tooling.
 - `common`: execution-context helpers, request-id middleware, base serializer and pagination DTOs, shared types.
+- `auth`: `AuthGuard` over a pluggable `AuthStrategy` chain, `JwtStrategy`, `BearerTokenStrategy`,
+  `ApiKeyStrategy`, and the `@Public`, `@OptionalAuth`, `@UseAuthStrategies`, `@Auth`, `@CurrentUser` decorators.
+- `permissions`: `RolesGuard`, `PermissionsGuard`, `PoliciesGuard`, a wildcard-aware `PermissionAbility`, the default
+  `RoleBasedAbilityFactory`, and the `@Roles`, `@RequirePermissions`, `@RequireAnyPermission`, `@CheckPolicies`,
+  `@CurrentAbility` decorators plus `createPermissionDecorator()`.
+- `exceptions`: `ApplicationException` and typed HTTP errors with stable error codes.
