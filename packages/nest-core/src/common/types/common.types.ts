@@ -23,6 +23,10 @@ export interface HttpRequestLike {
   url?: string;
   originalUrl?: string;
   ip?: string;
+  /** Route parameters (`/articles/:id` → `{ id }`), set by the router. */
+  params?: Record<string, string>;
+  query?: unknown;
+  body?: unknown;
   /** Correlation id assigned by `RequestIdMiddleware`. */
   id?: string;
   [key: string]: unknown;
