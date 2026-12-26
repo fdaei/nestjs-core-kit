@@ -1,7 +1,7 @@
 {
   "name": "nestjs-core-kit",
   "private": true,
-  "description": "Monorepo for @my-org/nest-core and its examples",
+  "description": "Monorepo for @fdaei/nest-core and its examples",
   "license": "MIT",
   "workspaces": [
     "packages/*",
@@ -11,15 +11,15 @@
     "node": ">=20.11"
   },
   "scripts": {
-    "build": "npm run build -w @my-org/nest-core && npm run build -w basic-app",
-    "test": "npm test -w @my-org/nest-core && npm test -w basic-app",
-    "test:cov": "npm run test:cov -w @my-org/nest-core",
+    "build": "npm run build -w @fdaei/nest-core && npm run build -w basic-app",
+    "test": "npm test -w @fdaei/nest-core && npm test -w basic-app",
+    "test:cov": "npm run test:cov -w @fdaei/nest-core",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "check:circular": "madge --circular --extensions ts --ts-config packages/nest-core/tsconfig.json packages/nest-core/src",
-    "typecheck": "npm run typecheck -w @my-org/nest-core && npm run typecheck -w basic-app",
+    "typecheck": "npm run typecheck -w @fdaei/nest-core && npm run typecheck -w basic-app",
     "verify": "npm run lint && npm run format:check && npm run check:circular && npm run build && npm test"
   },
   "devDependencies": {

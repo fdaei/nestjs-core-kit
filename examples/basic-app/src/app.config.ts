@@ -1,4 +1,4 @@
-import { EnvBoolean } from '@my-org/nest-core';
+import { EnvBoolean } from '@fdaei/nest-core';
 import { IsBoolean, IsIn, IsInt, IsString, Max, Min, MinLength } from 'class-validator';
 
 /** Every setting the app reads, validated once at startup. Inject it anywhere by its class. */

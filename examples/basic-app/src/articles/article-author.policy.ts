@@ -1,4 +1,4 @@
-import type { IPolicyHandler, PolicyContext } from '@my-org/nest-core';
+import type { IPolicyHandler, PolicyContext } from '@fdaei/nest-core';
 import { Injectable } from '@nestjs/common';
 
 import { ArticlesService } from './articles.service';

@@ -1,4 +1,4 @@
-import { createValidationPipe } from '@my-org/nest-core';
+import { createValidationPipe } from '@fdaei/nest-core';
 import type { INestApplication } from '@nestjs/common';
 import { Test } from '@nestjs/testing';
 import { sign } from 'jsonwebtoken';

@@ -1,4 +1,4 @@
-import { CurrentUser, type Principal, Public, RawResponse } from '@my-org/nest-core';
+import { CurrentUser, type Principal, Public, RawResponse } from '@fdaei/nest-core';
 import { Controller, Get } from '@nestjs/common';
 
 @Controller()

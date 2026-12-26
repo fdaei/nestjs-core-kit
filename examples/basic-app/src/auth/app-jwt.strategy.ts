@@ -1,4 +1,4 @@
-import { JwtStrategy } from '@my-org/nest-core';
+import { JwtStrategy } from '@fdaei/nest-core';
 import { Injectable } from '@nestjs/common';
 
 import { AppConfig } from '../app.config';

@@ -1,4 +1,4 @@
-# @my-org/nest-core
+# @fdaei/nest-core
 
 A reusable enterprise-grade NestJS foundation containing authentication, authorization, policies, interceptors,
 exception handling and configuration utilities.
@@ -40,7 +40,7 @@ export class ArticlesController {
 ## Installation
 
 ```bash
-npm install @my-org/nest-core
+npm install @fdaei/nest-core
 ```
 
 Peer dependencies, which a NestJS app already has:
@@ -66,7 +66,7 @@ export class AppConfig {
 ```ts
 // app-jwt.strategy.ts
 import { Injectable } from '@nestjs/common';
-import { JwtStrategy } from '@my-org/nest-core';
+import { JwtStrategy } from '@fdaei/nest-core';
 
 @Injectable()
 export class AppJwtStrategy extends JwtStrategy {
@@ -78,7 +78,7 @@ export class AppJwtStrategy extends JwtStrategy {
 
 ```ts
 // app.module.ts
-import { NestCoreModule, TypedConfigModule } from '@my-org/nest-core';
+import { NestCoreModule, TypedConfigModule } from '@fdaei/nest-core';
 
 @Module({
   imports: [
@@ -384,7 +384,7 @@ ConfigValidationError: Invalid configuration for AppConfig:
 For scripts and module factories that run outside DI, use the lightweight readers:
 
 ```ts
-import { env, nodeEnv } from '@my-org/nest-core';
+import { env, nodeEnv } from '@fdaei/nest-core';
 
 const port = env.int('PORT', 3000);
 const secret = env.string('JWT_SECRET'); // throws EnvError when missing
@@ -458,12 +458,12 @@ curl -H "authorization: Bearer $TOKEN" localhost:3000/articles
 
 1. Update `packages/nest-core/CHANGELOG.md`: move the entries from `[Unreleased]` into a new version section.
 2. Bump the version without creating a tag from the workspace:
-   `npm version <patch|minor|major> -w @my-org/nest-core --no-git-tag-version`.
+   `npm version <patch|minor|major> -w @fdaei/nest-core --no-git-tag-version`.
 3. Commit, then tag `vX.Y.Z` and push the commit and the tag.
 4. Run `npm run verify`.
-5. Run `npm publish -w @my-org/nest-core`. `prepack` copies this README into the package and builds it, and
+5. Run `npm publish -w @fdaei/nest-core`. `prepack` copies this README into the package and builds it, and
    `prepublishOnly` typechecks and tests it. `publishConfig.access` is `public`. Check the tarball first with
-   `npm pack -w @my-org/nest-core --dry-run`.
+   `npm pack -w @fdaei/nest-core --dry-run`.
 
 Only `dist/`, `README.md`, `LICENSE` and `CHANGELOG.md` are published.
 

@@ -1,4 +1,4 @@
-import { BaseSerializer } from '@my-org/nest-core';
+import { BaseSerializer } from '@fdaei/nest-core';
 import { Expose } from 'class-transformer';
 
 export class ArticleSerializer extends BaseSerializer {

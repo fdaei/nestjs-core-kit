@@ -1,4 +1,4 @@
-import { CheckPolicies, CurrentUser, PaginationQueryDto, type Principal, Roles, Serialize } from '@my-org/nest-core';
+import { CheckPolicies, CurrentUser, PaginationQueryDto, type Principal, Roles, Serialize } from '@fdaei/nest-core';
 import { Body, Controller, Delete, Get, HttpCode, Param, Patch, Post, Query } from '@nestjs/common';
 
 import { ArticleAuthorPolicy } from './article-author.policy';

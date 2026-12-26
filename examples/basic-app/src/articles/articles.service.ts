@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto';
 
-import { BusinessRuleError, NotFoundError, type Paginated, type PaginationQueryDto } from '@my-org/nest-core';
+import { BusinessRuleError, NotFoundError, type Paginated, type PaginationQueryDto } from '@fdaei/nest-core';
 import { Injectable } from '@nestjs/common';
 
 import type { Article } from './article.entity';

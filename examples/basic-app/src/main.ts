@@ -1,6 +1,6 @@
 import 'reflect-metadata';
 
-import { createValidationPipe } from '@my-org/nest-core';
+import { createValidationPipe } from '@fdaei/nest-core';
 import { Logger } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 

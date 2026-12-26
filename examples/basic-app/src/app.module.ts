@@ -1,4 +1,4 @@
-import { mongoDuplicateKeyMapper, NestCoreModule, TypedConfigModule } from '@my-org/nest-core';
+import { mongoDuplicateKeyMapper, NestCoreModule, TypedConfigModule } from '@fdaei/nest-core';
 import { Module } from '@nestjs/common';
 
 import { AppConfig } from './app.config';

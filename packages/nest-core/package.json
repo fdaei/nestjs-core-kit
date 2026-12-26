@@ -1,5 +1,5 @@
 {
-  "name": "@my-org/nest-core",
+  "name": "@fdaei/nest-core",
   "version": "0.1.0",
   "description": "A reusable enterprise-grade NestJS foundation containing authentication, authorization, policies, interceptors, exception handling and configuration utilities.",
   "license": "MIT",
@@ -16,7 +16,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/my-org/nestjs-core-kit.git",
+    "url": "git+https://github.com/fdaei/nestjs-core-kit.git",
     "directory": "packages/nest-core"
   },
   "main": "dist/index.js",

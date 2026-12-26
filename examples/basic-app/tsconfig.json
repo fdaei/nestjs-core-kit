@@ -5,7 +5,7 @@
     "types": ["node", "jest"],
     "baseUrl": ".",
     // Type-check and test against the package sources; `tsconfig.build.json` uses the built package instead.
-    "paths": { "@my-org/nest-core": ["../../packages/nest-core/src"] }
+    "paths": { "@fdaei/nest-core": ["../../packages/nest-core/src"] }
   },
   "include": ["src", "test"]
 }

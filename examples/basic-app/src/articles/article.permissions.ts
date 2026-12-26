@@ -1,4 +1,4 @@
-import { createPermissionDecorator } from '@my-org/nest-core';
+import { createPermissionDecorator } from '@fdaei/nest-core';
 
 /** `@ArticlePermission('publish')` requires `articles:publish`; unknown actions do not compile. */
 export const ArticlePermission = createPermissionDecorator('articles', [

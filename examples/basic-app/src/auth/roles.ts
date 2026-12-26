@@ -1,4 +1,4 @@
-import type { RolePermissionMap } from '@my-org/nest-core';
+import type { RolePermissionMap } from '@fdaei/nest-core';
 
 /** Role → permission grants for the default `RoleBasedAbilityFactory`. `admin` is a super role. */
 export const ROLES: RolePermissionMap = {

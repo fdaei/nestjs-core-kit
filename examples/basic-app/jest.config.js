@@ -6,6 +6,6 @@ module.exports = {
   roots: ['<rootDir>/test'],
   testRegex: '\\.spec\\.ts$',
   transform: { '^.+\\.ts$': ['ts-jest', { tsconfig: '<rootDir>/tsconfig.json' }] },
-  moduleNameMapper: { '^@my-org/nest-core$': '<rootDir>/../../packages/nest-core/src' },
+  moduleNameMapper: { '^@fdaei/nest-core$': '<rootDir>/../../packages/nest-core/src' },
   setupFiles: ['reflect-metadata'],
 };
